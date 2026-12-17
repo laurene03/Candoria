@@ -54,7 +54,7 @@ Material:
     - _QueueControl: 0
     - _QueueOffset: 0
     - _voronoiAgitation: 1
-    - _voronoipower: 2
+    - _voronoipower: 1
     - _voronoiscale: 33.91
     m_Colors:
     - _basecolor: {r: 0, g: 0, b: 0, a: 1}

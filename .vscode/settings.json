@@ -67,6 +67,6 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "Candoria.slnx",
+    "dotnet.defaultSolution": "CandoriaTest.slnx",
     "dotnet.enableWorkspaceBasedDevelopment": false
 }
